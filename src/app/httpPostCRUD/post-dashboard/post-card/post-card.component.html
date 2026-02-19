@@ -1,0 +1,19 @@
+<div class="card h-100 mt-4">
+  <div class="card-header">
+    <h4 class="m-0">
+      {{ postObj.title }}
+    </h4>
+  </div>
+  <div class="card-body">
+    {{ postObj.content }}
+  </div>
+  <div class="card-footer">
+    <button
+      [routerLink]="['/posts', postObj.postId]"
+      mat-stroked-button
+      color="primary"
+    >
+      Read More...
+    </button>
+  </div>
+</div>

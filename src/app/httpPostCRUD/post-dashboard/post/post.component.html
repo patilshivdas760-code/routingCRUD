@@ -1,0 +1,15 @@
+<div class="card" *ngIf="postObj">
+   <div class="card-header">
+        <h2 class="m-0">{{postObj.title}}</h2>
+   </div>
+   <div class="card-body">
+        <p class="m-0">
+            {{postObj.content}}
+        </p>
+   </div>
+   <div class="card-footer d-flex justify-content-between">
+        <button  routerLink="edit"
+        mat-stroked-button color="primary">Edit</button>
+        <button (click)="onRemove()" mat-stroked-button color="warn">Remove</button>
+   </div>
+</div>
